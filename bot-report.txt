@@ -1,0 +1,144 @@
+
+--- paper_wallet.json ---
+{
+  "cash_idr": 5466639.639603757,
+  "positions": [
+    {
+      "pair": "tao_idr",
+      "qty": 0.15452794215763554,
+      "entry_price": 4015984.0,
+      "entry_time": 1794425222.6343095,
+      "entry_features": {
+        "rsi": 0.06040247674955079,
+        "macd_hist": 0.08713465786669398,
+        "ema_trend": 0.35782143186685245,
+        "close": 4015984.0,
+        "volume": 16.487,
+        "ema_fast": 4033522.8195335036,
+        "ema_slow": 4004240.0826114384,
+        "bb_pos": 0.18700328631168905,
+        "stoch_k": -0.2999133556133185,
+        "atr_raw": 0.004511843794900085,
+        "atr_pct": -0.9097631241019983,
+        "engulfing_bull": 0.0,
+        "engulfing_bear": 0.0,
+        "hammer": 0.0,
+        "shooting_star": 0.0,
+        "doji": 0.0,
+        "marubozu_bull": 0.0,
+        "marubozu_bear": 0.0,
+        "three_white": 0.0,
+        "three_black": 0.0,
+        "inside_bar": 0.0,
+        "vol_sma_ratio": 8.631259325183889,
+        "obv_slope": -0.2543551737304894,
+        "vwap_dev": 0.12845488719961248,
+        "volatility_pct": 0.6743100036516545,
+        "_scan_score": 0.4116589256231924
+      },
+      "cost_idr": 622449.0905295786
+    },
+    {
+      "pair": "btc_idr",
+      "qty": 0.0005138930704622599,
+      "entry_price": 1335824194.0,
+      "entry_time": 1794475459.775966,
+      "entry_features": {
+        "rsi": -0.22877118623608694,
+        "macd_hist": 0.035339318119356054,
+        "ema_trend": -0.14673342177147278,
+        "close": 1335824194.0,
+    
+
+--- brain.json ---
+{
+  "entry_threshold": 0.105,
+  "stop_loss_pct": 0.008,
+  "take_profit_pct": 0.035,
+  "alloc_frac": 0.1,
+  "lr": 0.1,
+  "total_wins": 66,
+  "total_losses": 361,
+  "score_min": 0.35,
+  "signal_floor": 0.02,
+  "scalp_strong": 0.1,
+  "scalp_floor": 0.04,
+  "_silence_anchor": 1794484958.1138763
+}
+
+--- pengalaman terakhir (452 entri) ---
+{"t": 1795949629.599262, "type": "online", "pnl_pct": -0.016206615852960744, "reason": "stop_loss", "lessons": ["rsi_reversal: rugi -> bobot turun 1.99->1.88", "vwap_reversion: rugi -> bobot turun 1.64->1.55", "bollinger_reversion: rugi -> bobot turun 1.56->1.47", "stochastic_os: rugi -> bobot turun
+{"t": 1796125553.157069, "type": "online", "pnl_pct": 0.0245279838217551, "reason": "signal_exit", "lessons": ["bollinger_reversion: profit -> bobot naik 1.56->1.68", "stochastic_os: profit -> bobot naik 1.25->1.35", "ema_trend: profit -> bobot naik 0.96->1.04", "profit -> entry_threshold DITURUNKAN
+{"t": 1796427550.9806569, "type": "online", "pnl_pct": -0.07888591691500099, "reason": "stop_loss", "lessons": ["vwap_reversion: rugi -> bobot turun 1.64->1.48", "stochastic_os: rugi -> bobot turun 1.25->1.12", "macd_momentum: rugi -> bobot turun 0.99->0.89", "stop_loss diperketat -> 0.800%", "entry
+
+--- paper_wallet.json ---
+{
+  "cash_idr": 4919975.675643382,
+  "positions": [
+    {
+      "pair": "tao_idr",
+      "qty": 0.15452794215763554,
+      "entry_price": 4015984.0,
+      "entry_time": 1794425222.6343095,
+      "entry_features": {
+        "rsi": 0.06040247674955079,
+        "macd_hist": 0.08713465786669398,
+        "ema_trend": 0.35782143186685245,
+        "close": 4015984.0,
+        "volume": 16.487,
+        "ema_fast": 4033522.8195335036,
+        "ema_slow": 4004240.0826114384,
+        "bb_pos": 0.18700328631168905,
+        "stoch_k": -0.2999133556133185,
+        "atr_raw": 0.004511843794900085,
+        "atr_pct": -0.9097631241019983,
+        "engulfing_bull": 0.0,
+        "engulfing_bear": 0.0,
+        "hammer": 0.0,
+        "shooting_star": 0.0,
+        "doji": 0.0,
+        "marubozu_bull": 0.0,
+        "marubozu_bear": 0.0,
+        "three_white": 0.0,
+        "three_black": 0.0,
+        "inside_bar": 0.0,
+        "vol_sma_ratio": 8.631259325183889,
+        "obv_slope": -0.2543551737304894,
+        "vwap_dev": 0.12845488719961248,
+        "volatility_pct": 0.6743100036516545,
+        "_scan_score": 0.4116589256231924
+      },
+      "cost_idr": 622449.0905295786
+    },
+    {
+      "pair": "btc_idr",
+      "qty": 0.0005138930704622599,
+      "entry_price": 1335824194.0,
+      "entry_time": 1794475459.775966,
+      "entry_features": {
+        "rsi": -0.22877118623608694,
+        "macd_hist": 0.035339318119356054,
+        "ema_trend": -0.14673342177147278,
+        "close": 1335824194.0,
+    
+
+--- brain.json ---
+{
+  "entry_threshold": 0.105,
+  "stop_loss_pct": 0.008,
+  "take_profit_pct": 0.035,
+  "alloc_frac": 0.1,
+  "lr": 0.1,
+  "total_wins": 66,
+  "total_losses": 361,
+  "score_min": 0.35,
+  "signal_floor": 0.02,
+  "scalp_strong": 0.1,
+  "scalp_floor": 0.04,
+  "_silence_anchor": 1794484958.1138763
+}
+
+--- pengalaman terakhir (452 entri) ---
+{"t": 1795949629.599262, "type": "online", "pnl_pct": -0.016206615852960744, "reason": "stop_loss", "lessons": ["rsi_reversal: rugi -> bobot turun 1.99->1.88", "vwap_reversion: rugi -> bobot turun 1.64->1.55", "bollinger_reversion: rugi -> bobot turun 1.56->1.47", "stochastic_os: rugi -> bobot turun
+{"t": 1796125553.157069, "type": "online", "pnl_pct": 0.0245279838217551, "reason": "signal_exit", "lessons": ["bollinger_reversion: profit -> bobot naik 1.56->1.68", "stochastic_os: profit -> bobot naik 1.25->1.35", "ema_trend: profit -> bobot naik 0.96->1.04", "profit -> entry_threshold DITURUNKAN
+{"t": 1796427550.9806569, "type": "online", "pnl_pct": -0.07888591691500099, "reason": "stop_loss", "lessons": ["vwap_reversion: rugi -> bobot turun 1.64->1.48", "stochastic_os: rugi -> bobot turun 1.25->1.12", "macd_momentum: rugi -> bobot turun 0.99->0.89", "stop_loss diperketat -> 0.800%", "entry
